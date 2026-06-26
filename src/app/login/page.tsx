@@ -67,7 +67,7 @@ export default function LoginPage() {
       <button
         disabled={buttonDisabled || loading}
         onClick={onLogin}
-        className="p-2 border border-gray-300 rounded-lg mb-4 focus:outline-none focus:border-gray-600 disabled:opacity-50"
+        className="p-2 border border-gray-300 rounded-lg mb-4 focus:outline-none focus:border-gray-600 disabled:opacity-50 hover:bg-gray-900"
       >
         {loading ? "Logging in..." : "Login"}
       </button>
